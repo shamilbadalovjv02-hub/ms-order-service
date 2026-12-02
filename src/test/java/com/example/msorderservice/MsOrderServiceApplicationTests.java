@@ -1,4 +1,4 @@
-package com.delivery.msorderservice;
+package com.example.msorderservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
